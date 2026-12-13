@@ -1,0 +1,20 @@
+pad,group,board_side,map_position,signal,evidence,running_V_coin_cell,resistance_to_VCC_ohm_approx,diode_black_on_GND_V_approx,diode_red_on_GND_V_approx,reset_via_1k_to_GND,RE01_ball_candidate_or_match
+B1,G1,battery,upper 1 from left,unknown,no direct continuity to VCC,,,,,,
+B2,G1,battery,upper 2 from left,unknown,no direct continuity to VCC,,,,,,
+B3,G1,battery,upper 3 from left,unknown,no direct continuity to VCC,,,,,,
+B4,G1,battery,upper 4 from left,unknown,no direct continuity to VCC,,,,,,
+B5,G1,battery,upper 5 from left,unknown,no direct continuity to VCC,,,,,,
+B6,G1,battery,upper 6 from left,GND,continuity to battery negative,0,,,,,
+B7,G1,battery,lower 1 from left,unknown,no direct continuity to VCC,,,,,,
+B8,G1,battery,lower 2 from left,unknown,no direct continuity to VCC,,,,,,
+B9,G1,battery,lower 3 from left,unknown,no direct continuity to VCC,,,,,,
+B10,G1,battery,lower 4 from left,unknown,no direct continuity to VCC,,,,,,
+B11,G1,battery,lower 5 from left,unknown,no direct continuity to VCC,,,,,,
+F1,G2,MCU,upper 1 from left,unknown,no direct continuity to GND or VCC,0,,1.95,0.59,,
+F2,G2,MCU,upper 2 from left,unknown,no direct continuity to GND or VCC,0,,1.95,0.59,,
+F3,G2,MCU,upper 3 from left,unknown,no direct continuity to GND or VCC,0,,1.95,0.59,,
+F4,G2,MCU,upper 4 from left,unknown,no direct continuity to GND or VCC,0,,1.95,0.59,,
+F5,G2,MCU,lower left,RES#,functional reset,3,10000,,,yes,B11
+F6,G2,MCU,lower right,MD?,hypothesis only,3,10000000,,,no,C10?
+T1,G3,MCU,upper,SWCLK,repeated SWD responses with recorded wiring,3,10000,1.95,0.73,no,A9
+T2,G3,MCU,lower left,SWDIO,repeated SWD responses with recorded wiring,3,10000,1.95,0.73,no,C9

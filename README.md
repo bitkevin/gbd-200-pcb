@@ -4,7 +4,7 @@ On the GBD-200-1 examined here, **T1 is SWCLK, T2 is SWDIO, F5 is active-low res
 
 These findings come from one watch. The PCB is marked **3481** near the display flex. Casio's operating guide for this model is **3506**. Compare the pad pattern and nearby components with your board before using the labels. [Casio GBD-200-1](https://www.casio.com/us/watches/gshock/product.GBD-200-1/) · [Operation Guide 3506](https://www.casio.com/content/dam/casio/global/support/manuals/watches/pdf/35/3506/qw3506_EN.pdf)
 
-[Electrical measurements](measurements.md) · [All 19 pads as CSV](pads.csv) · [Component photos and markings](components.md)
+[Electrical measurements](measurements.md) · [OpenOCD diagnostics](openocd/README.md) · [All 19 pads as CSV](pads.csv) · [Component photos and markings](components.md)
 
 ## Test pad map
 
